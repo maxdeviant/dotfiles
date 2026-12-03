@@ -202,6 +202,10 @@
     nickel
     nls
 
+    # Code::Stats language server. The path is absolute because this file is
+    # reached through a symlink.
+    (callPackage /Users/maxdeviant/dotfiles/pkgs/code-stats-ls.nix { })
+
     # # Adds the 'hello' command to your environment. It prints a friendly
     # # "Hello, world!" when run.
     # pkgs.hello
